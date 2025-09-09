@@ -1,0 +1,42 @@
+{
+  "DeploymentId": "chain-109",
+  "StateProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "UniversalVerifierProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "IdentityTreeStoreProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "CredentialAtomicQueryMTPV2ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "CredentialAtomicQuerySigV2ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "CredentialAtomicQueryV3ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "LinkedMultiQueryValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "AuthV2ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "EthIdentityValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "VCPaymentProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "MCPaymentProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "StateProxyFinalImplementationModule": {
+    "defaultIdType": "0x0109"
+  },
+  "CrossChainProofValidatorModule": {
+    "oracleSigningAddress": "0x0aD316c6D3F29B76cBd8f5a1ED5e3990c6B5174C"
+  }
+}

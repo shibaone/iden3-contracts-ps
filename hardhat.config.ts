@@ -41,6 +41,12 @@ const config: HardhatUserConfig = {
       {
         version: "0.8.27",
       },
+      {
+        version: "0.4.6",
+      },
+      {
+        version: "0.4.11",
+      },
     ],
     overrides: {
       "contracts/verifiers/UniversalVerifier.sol": {
@@ -205,6 +211,26 @@ const config: HardhatUserConfig = {
       // accounts: process.env.PRIVATE_KEY ? [`0x${process.env.PRIVATE_KEY}`] : DEFAULT_ACCOUNTS,
       ledgerAccounts: [`${process.env.LEDGER_ACCOUNT}`],
     },
+    puppynet: {
+      chainId: 157,
+      url: `${process.env.PUPPYNET_RPC_URL}`,
+      accounts: process.env.PRIVATE_KEY ? [`0x${process.env.PRIVATE_KEY}`] : DEFAULT_ACCOUNTS,
+      // ledgerAccounts: [`${process.env.LEDGER_ACCOUNT}`],
+      gas: "auto" as const,
+      gasPrice: "auto" as const,
+      blockGasLimit: 20000000,
+      timeout: 60000,
+    },
+    shibarium: {
+      chainId: 109,
+      url: `${process.env.SHIBARIUM_RPC_URL}`,
+      accounts: process.env.PRIVATE_KEY ? [`0x${process.env.PRIVATE_KEY}`] : DEFAULT_ACCOUNTS,
+      // ledgerAccounts: [`${process.env.LEDGER_ACCOUNT}`],
+      gas: "auto" as const,
+      gasPrice: "auto" as const,
+      blockGasLimit: 20000000,
+      timeout: 60000,
+    },
     // hardhat: {
     //   chainId: 80002,
     //   forking: {
@@ -278,7 +304,9 @@ const config: HardhatUserConfig = {
       "zkevm-mainnet": process.env.ZKEVM_EXPLORER_API_KEY || "",
       "billions-test": "test",
       "billions-main": "main",
-      "base": process.env.BASE_EXPLORER_API_KEY || "",
+      base: process.env.BASE_EXPLORER_API_KEY || "",
+      puppynet: process.env.PUPPYNET_API_KEY || "abc",
+      shibarium: process.env.SHIBARIUM_API_KEY || "abc",
     },
     customChains: [
       {
@@ -335,6 +363,22 @@ const config: HardhatUserConfig = {
         urls: {
           apiURL: "https://api-zkevm.polygonscan.com/api",
           browserURL: "https://docs.polygonscan.com/polygon-zkevm",
+        },
+      },
+      {
+        network: "puppynet",
+        chainId: 157,
+        urls: {
+          apiURL: "https://puppyscan.shib.io/api/",
+          browserURL: "https://puppyscan.shib.io/",
+        },
+      },
+      {
+        network: "shibarium",
+        chainId: 109,
+        urls: {
+          apiURL: "https://www.shibariumscan.io/api/",
+          browserURL: "https://www.shibariumscan.io/",
         },
       },
     ],

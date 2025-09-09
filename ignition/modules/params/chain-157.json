@@ -1,0 +1,167 @@
+{
+  "DeploymentId": "chain-157",
+  "StateProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "UniversalVerifierProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "IdentityTreeStoreProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "CredentialAtomicQueryMTPV2ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "CredentialAtomicQuerySigV2ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "CredentialAtomicQueryV3ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "LinkedMultiQueryValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "AuthV2ValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "EthIdentityValidatorProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "VCPaymentProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "MCPaymentProxyFirstImplementationModule": {
+    "proxyAdminOwner": "0xf518CcaC8Adf316b99ca226FEC4359fAc56db5C6"
+  },
+  "StateProxyFinalImplementationModule": {
+    "defaultIdType": "0x0157"
+  },
+  "CrossChainProofValidatorModule": {
+    "oracleSigningAddress": "0x0aD316c6D3F29B76cBd8f5a1ED5e3990c6B5174C"
+  },
+  "Create2AddressAnchorAtModule": {
+    "contractAddress": "0xA763B52E49b1aB5a76aeaB90ECeDAf3415E5ec7b"
+  },
+  "Poseidon1AtModule": {
+    "contractAddress": "0xE47f1395D1647a140faa5Ed09F44F71894C29C2C"
+  },
+  "Poseidon2AtModule": {
+    "contractAddress": "0x562ABE36888D7781Edf5234136388d7555Cf562f"
+  },
+  "Poseidon3AtModule": {
+    "contractAddress": "0xd951601D8643079d776925A22a8b919A49eE238e"
+  },
+  "Poseidon4AtModule": {
+    "contractAddress": "0xEEDb6700a42F2D989e16FbD3F60A2EC648f81EFc"
+  },
+  "SmtLibAtModule": {
+    "contractAddress": "0x5465634e8d37EDBaD3f86DFaF204235705D0a3bD"
+  },
+  "StateAtModule": {
+    "proxyAddress": "0xBF2E9797ae55e66Ac6BdbF04859365C6F2155Fc0",
+    "proxyAdminAddress": "0xe0E2FC951bD83BD7aA60B472eF17F00E6DaA3405"
+  },
+  "UniversalVerifierAtModule": {
+    "proxyAddress": "0xbbe69e23e8579b69D7e73e77Ac250e183CA7779e",
+    "proxyAdminAddress": "0x57287715E392a9edC2485701E455501054A24F05"
+  },
+  "IdentityTreeStoreAtModule": {
+    "proxyAddress": "0xD8c3C751dfB270A77B2023791c818B40E8Aaf578",
+    "proxyAdminAddress": "0x442e9fa5D32d0F2cF3d2DB78Fe33216B16B75Cee"
+  },
+  "CredentialAtomicQueryMTPV2ValidatorAtModule": {
+    "proxyAddress": "0xF17D11F1743a9Ce993362867ABF9b078e78f02eA",
+    "proxyAdminAddress": "0x42e24168cbaE7fC159fff2AEb0040A8E73BEA535"
+  },
+  "CredentialAtomicQuerySigV2ValidatorAtModule": {
+    "proxyAddress": "0x8726b65449FA4e50707Ac51D5cE9b7c49103f231",
+    "proxyAdminAddress": "0x08F2B7bAAA9bAAf3f69f9d11fc0B12Bd3c0cBf64"
+  },
+  "CredentialAtomicQueryV3ValidatorAtModule": {
+    "proxyAddress": "0xe02B27939a8663cF6D563193EfC3FD45A6Dd4FF9",
+    "proxyAdminAddress": "0x10Ff16e9FF0F84896E7314C3D07f7814e595180E"
+  },
+  "LinkedMultiQueryValidatorAtModule": {
+    "proxyAddress": "0x68C78ae17098C531aAF254298c4Ccea628F64ED4",
+    "proxyAdminAddress": "0x63F4df4BCD86c6FBd08B9b5711832959d5737477"
+  },
+  "AuthV2ValidatorAtModule": {
+    "proxyAddress": "0xff876467Ab722F6dF3288beEda4075e997fA66E6",
+    "proxyAdminAddress": "0x1b8329cf1855FCB0992157e427cF6f9D768FE526"
+  },
+  "EthIdentityValidatorAtModule": {
+    "proxyAddress": "0xaA788860F111D422BeA7265A5824E51Cd6422E4A",
+    "proxyAdminAddress": "0x3991E0F6571a66E0c1d25571336625728C9c0Fa8"
+  },
+  "MCPaymentAtModule": {
+    "proxyAddress": "0xE41C52Ec0A4a41d0646Dd0a78DA13539737A1196",
+    "proxyAdminAddress": "0xA35eEAC0c9f066B1Aa748c7813741B0b719a91AF"
+  },
+  "VCPaymentAtModule": {
+    "proxyAddress": "0x4E4dBCaB640DFA724074887E99227a7b0b781e8c",
+    "proxyAdminAddress": "0xf616E7f26EfF1161d9b62e65dc5Db1e6B1a07B02"
+  },
+  "MCPaymentProxyFinalImplementationModule": {
+    "ownerPercentage": 15
+  },
+  "CrossChainProofValidatorAtModule": {
+    "contractAddress": "0x523b44C91AD382a6BBC2a2d18b6Db0d551a484D9"
+  },
+  "StateLibAtModule": {
+    "contractAddress": "0x190b6651925192C9296270C8Bb1C2FE07B000b1A"
+  },
+  "StateNewImplementationAtModule": {
+    "contractAddress": "0xF95f98fC6984e0BA63Ffd2A0bb7055F8Cc7EdE5D"
+  },
+  "Groth16VerifierStateTransitionAtModule": {
+    "contractAddress": "0x908104EF02E6dA3C769D032B439e7515952f80E8"
+  },
+  "VerifierLibAtModule": {
+    "contractAddress": "0x4a8929720DF1B2Fb17b2EB7D565e7fBEb5de6078"
+  },
+  "UniversalVerifierNewImplementationAtModule": {
+    "contractAddress": "0x7dB1AEff7A8Cc00D31c69fd4992a20947B6c961a"
+  },
+  "IdentityTreeStoreNewImplementationAtModule": {
+    "contractAddress": "0x195541e1dDE33ab0CcAB2Cd8adA30E34824F10a6"
+  },
+  "CredentialAtomicQueryMTPV2ValidatorNewImplementationAtModule": {
+    "contractAddress": "0x1a02466790F2070546188f1413B4AaF0c244D005"
+  },
+  "Groth16VerifierMTPWrapperAtModule": {
+    "contractAddress": "0x9d636944101921B0C936Bc9Ad577F4FF5fe992A1"
+  },
+  "CredentialAtomicQuerySigV2ValidatorNewImplementationAtModule": {
+    "contractAddress": "0x078956C42Be2f0A50809A1fD1edD7838B1b7d562"
+  },
+  "Groth16VerifierSigWrapperAtModule": {
+    "contractAddress": "0x88A5819b1267bFab40dea56aBCe2958636153377"
+  },
+  "CredentialAtomicQueryV3ValidatorNewImplementationAtModule": {
+    "contractAddress": "0x435413314D7Fcc6A169625b1a389C8B6E9e4a37a"
+  },
+  "Groth16VerifierV3WrapperAtModule": {
+    "contractAddress": "0x1Ca76E455B00194ccE0CF3Cf14F867BBCe9d4804"
+  },
+  "LinkedMultiQueryValidatorNewImplementationAtModule": {
+    "contractAddress": "0x13E06F8F5cdeE32C8c1BEeAeA85384e2d3f0D1c4"
+  },
+  "Groth16VerifierLinkedMultiQuery10WrapperAtModule": {
+    "contractAddress": "0xbB613d8E0634FA29c2d261596671e717A05a7C9b"
+  },
+  "AuthV2ValidatorNewImplementationAtModule": {
+    "contractAddress": "0x35198a8335BE4Ad4B650FE16309B8f34812fF892"
+  },
+  "Groth16VerifierAuthV2WrapperAtModule": {
+    "contractAddress": "0xbf1CE443D75aAB87b380b1f6d0b0Cd3726008972"
+  },
+  "EthIdentityValidatorNewImplementationAtModule": {
+    "contractAddress": "0x9cCa7fe87D7eDe45CdDB25c2083d854455D37327"
+  },
+  "VCPaymentNewImplementationAtModule": {
+    "contractAddress": "0x41D73C83Da48B73d4ac86dccf08D7Ff9d4A27673"
+  },
+  "MCPaymentNewImplementationAtModule": {
+    "contractAddress": "0xD6c5d380d7D45e30D23C3e76bdF3b3e2cfec09af"
+  }
+}
