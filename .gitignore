@@ -18,3 +18,5 @@ scripts/upgrade/verifiers/helpers/circuits
 !ignition/modules/params/localhost.json
 !ignition/deployments/**/artifacts
 ignition/deployments/chain-31337
+# macOS system files
+.DS_Store
